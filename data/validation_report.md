@@ -1,6 +1,6 @@
 # DP World / LIV pull validation
 
-File: `output/rounds_ext.csv`, 105,129 rows
+File: `output/rounds_ext.csv`, 105,577 rows
 
 ## Checks
 - PASS **schema**: columns match the model schema
@@ -17,15 +17,16 @@ File: `output/rounds_ext.csv`, 105,129 rows
 - PASS **one tour and name per event id**: 0 ids on two tours, 0 ids with two names
 - PASS **no duplicate tournaments**: 0 event ids sharing a name and start date
 - PASS **no overlap with PGA Tour feed**: 0 events already in the PGA data
-- PASS **player ids match the model**: 2218 of 2218 ids already in our crosswalk carry the same player (0.00% mismatch)
-- WARN **new player ids**: 12 ids not yet in the crosswalk (new names; the model adds them). e.g. ['Jack Dyer', 'Louis Dobbelar', 'Steve Lewton', 'Damien McGrane', 'JR Galbraith', 'Greg Dalziel', 'Coby Carruthers', 'Matt Jager']
+- PASS **player ids match the model**: 2223 of 2223 ids already in our crosswalk carry the same player (0.00% mismatch)
+- WARN **new player ids**: 23 ids not yet in the crosswalk (new names; the model adds them). e.g. ['Jack Dyer', 'Louis Dobbelar', 'Steve Lewton', 'Damien McGrane', 'JR Galbraith', 'Greg Dalziel', 'Coby Carruthers', 'Matt Jager']
 - PASS **leaderboards consistent**: lowest total holds 1st in 100.0% of events; median Spearman(position, total) 0.997
 - PASS **baseline rows still present**: 100.00% of 105,129 previously validated rows found
 - PASS **baseline scores unchanged**: 100.00% identical
-- PASS **row count not shrinking**: 105,129 rows now vs 105,129 before
+- PASS **row count not shrinking**: 105,577 rows now vs 105,129 before
 
 ## New since last copy
-0 rows beyond the baseline, 0 new events:
+448 rows beyond the baseline, 1 new events:
+- 2026-11-26 eur BMW Australian PGA Championship (401921631)
 
 ## Coverage
 ```
@@ -39,6 +40,7 @@ eur  2018      13    5701
      2024      36   14881
      2025      35   14601
      2026      30   12519
+     2027       1     448
 liv  2022       7    1003
      2023      13    1862
      2024      13    2096
@@ -48,5 +50,5 @@ liv  2022       7    1003
 
 ## Result: PASSED (0 failures, 4 warnings)
 
-Generated 2026-11-24T20:11:02Z (GitHub run 3)
-<!-- run-status: {"generated_utc": "2026-11-24T20:11:02Z", "passed": true, "run_number": "3", "run_id": "45477992563", "rows": 105129} -->
+Generated 2026-11-30T22:37:53Z (GitHub run 14)
+<!-- run-status: {"generated_utc": "2026-11-30T22:37:53Z", "passed": true, "run_number": "14", "run_id": "46528906863", "rows": 105577} -->
