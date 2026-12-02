@@ -20,13 +20,12 @@ File: `output/rounds_ext.csv`, 105,577 rows
 - PASS **player ids match the model**: 2223 of 2223 ids already in our crosswalk carry the same player (0.00% mismatch)
 - WARN **new player ids**: 23 ids not yet in the crosswalk (new names; the model adds them). e.g. ['Jack Dyer', 'Louis Dobbelar', 'Steve Lewton', 'Damien McGrane', 'JR Galbraith', 'Greg Dalziel', 'Coby Carruthers', 'Matt Jager']
 - PASS **leaderboards consistent**: lowest total holds 1st in 100.0% of events; median Spearman(position, total) 0.997
-- PASS **baseline rows still present**: 100.00% of 105,129 previously validated rows found
+- PASS **baseline rows still present**: 100.00% of 105,577 previously validated rows found
 - PASS **baseline scores unchanged**: 100.00% identical
-- PASS **row count not shrinking**: 105,577 rows now vs 105,129 before
+- PASS **row count not shrinking**: 105,577 rows now vs 105,577 before
 
 ## New since last copy
-448 rows beyond the baseline, 1 new events:
-- 2026-11-26 eur BMW Australian PGA Championship (401921631)
+0 rows beyond the baseline, 0 new events:
 
 ## Coverage
 ```
@@ -50,5 +49,5 @@ liv  2022       7    1003
 
 ## Result: PASSED (0 failures, 4 warnings)
 
-Generated 2026-11-30T22:37:53Z (GitHub run 14)
-<!-- run-status: {"generated_utc": "2026-11-30T22:37:53Z", "passed": true, "run_number": "14", "run_id": "46528906863", "rows": 105577} -->
+Generated 2026-12-02T06:57:14Z (GitHub run 4)
+<!-- run-status: {"generated_utc": "2026-12-02T06:57:14Z", "passed": true, "run_number": "4", "run_id": "46828629000", "rows": 105577} -->
