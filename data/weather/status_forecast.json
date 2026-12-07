@@ -1,13 +1,12 @@
 {
   "mode": "forecast",
-  "generated_utc": "2026-12-03T21:13:20Z",
+  "generated_utc": "2026-12-07T23:19:04Z",
   "passed": true,
-  "rows": 403,
-  "courses": 3,
+  "rows": 288,
+  "courses": 2,
   "problems": [],
   "events": [
-    "Hero World Challenge",
-    "PGA TOUR Q-School presented by Korn Ferry"
+    "PGA Tour Q-School presented by Korn Ferry"
   ],
   "unknown_venues": []
 }
