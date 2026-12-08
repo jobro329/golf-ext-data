@@ -20,14 +20,12 @@ File: `output/rounds_ext.csv`, 106,296 rows
 - PASS **player ids match the model**: 2226 of 2226 ids already in our crosswalk carry the same player (0.00% mismatch)
 - WARN **new player ids**: 25 ids not yet in the crosswalk (new names; the model adds them). e.g. ['Jack Dyer', 'Louis Dobbelar', 'Steve Lewton', 'Damien McGrane', 'JR Galbraith', 'Greg Dalziel', 'Coby Carruthers', 'Matt Jager']
 - PASS **leaderboards consistent**: lowest total holds 1st in 100.0% of events; median Spearman(position, total) 0.997
-- PASS **baseline rows still present**: 100.00% of 105,577 previously validated rows found
+- PASS **baseline rows still present**: 100.00% of 106,296 previously validated rows found
 - PASS **baseline scores unchanged**: 100.00% identical
-- PASS **row count not shrinking**: 106,296 rows now vs 105,577 before
+- PASS **row count not shrinking**: 106,296 rows now vs 106,296 before
 
 ## New since last copy
-719 rows beyond the baseline, 2 new events:
-- 2026-12-03 eur Capital.com Australian Open (401921632)
-- 2026-12-03 eur Nedbank Golf Challenge (401921633)
+0 rows beyond the baseline, 0 new events:
 
 ## Coverage
 ```
@@ -51,5 +49,5 @@ liv  2022       7    1003
 
 ## Result: PASSED (0 failures, 4 warnings)
 
-Generated 2026-12-07T22:53:39Z (GitHub run 15)
-<!-- run-status: {"generated_utc": "2026-12-07T22:53:39Z", "passed": true, "run_number": "15", "run_id": "47938746837", "rows": 106296} -->
+Generated 2026-12-08T21:23:58Z (GitHub run 5)
+<!-- run-status: {"generated_utc": "2026-12-08T21:23:58Z", "passed": true, "run_number": "5", "run_id": "48164632602", "rows": 106296} -->
