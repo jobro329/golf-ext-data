@@ -1,8 +1,8 @@
 {
   "mode": "forecast",
-  "generated_utc": "2026-12-07T23:19:04Z",
+  "generated_utc": "2026-12-10T09:59:03Z",
   "passed": true,
-  "rows": 288,
+  "rows": 230,
   "courses": 2,
   "problems": [],
   "events": [
