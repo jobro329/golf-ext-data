@@ -1,6 +1,6 @@
 # DP World / LIV pull validation
 
-File: `output/rounds_ext.csv`, 106,296 rows
+File: `output/rounds_ext.csv`, 106,744 rows
 
 ## Checks
 - PASS **schema**: columns match the model schema
@@ -17,15 +17,17 @@ File: `output/rounds_ext.csv`, 106,296 rows
 - PASS **one tour and name per event id**: 0 ids on two tours, 0 ids with two names
 - PASS **no duplicate tournaments**: 0 event ids sharing a name and start date
 - PASS **no overlap with PGA Tour feed**: 0 events already in the PGA data
-- PASS **player ids match the model**: 2226 of 2226 ids already in our crosswalk carry the same player (0.00% mismatch)
-- WARN **new player ids**: 25 ids not yet in the crosswalk (new names; the model adds them). e.g. ['Jack Dyer', 'Louis Dobbelar', 'Steve Lewton', 'Damien McGrane', 'JR Galbraith', 'Greg Dalziel', 'Coby Carruthers', 'Matt Jager']
+- PASS **player ids match the model**: 2227 of 2227 ids already in our crosswalk carry the same player (0.00% mismatch)
+- WARN **new player ids**: 34 ids not yet in the crosswalk (new names; the model adds them). e.g. ['Jack Dyer', 'Louis Dobbelar', 'Steve Lewton', 'Damien McGrane', 'JR Galbraith', 'Greg Dalziel', 'Coby Carruthers', 'Matt Jager']
+- WARN **ids with two spellings**: 1 ids appear under different spellings
 - PASS **leaderboards consistent**: lowest total holds 1st in 100.0% of events; median Spearman(position, total) 0.997
 - PASS **baseline rows still present**: 100.00% of 106,296 previously validated rows found
 - PASS **baseline scores unchanged**: 100.00% identical
-- PASS **row count not shrinking**: 106,296 rows now vs 106,296 before
+- PASS **row count not shrinking**: 106,744 rows now vs 106,296 before
 
 ## New since last copy
-0 rows beyond the baseline, 0 new events:
+448 rows beyond the baseline, 1 new events:
+- 2026-12-10 eur AfrAsia Bank Mauritius Open (401921634)
 
 ## Coverage
 ```
@@ -39,7 +41,7 @@ eur  2018      13    5701
      2024      36   14881
      2025      35   14601
      2026      30   12519
-     2027       3    1167
+     2027       4    1615
 liv  2022       7    1003
      2023      13    1862
      2024      13    2096
@@ -47,7 +49,7 @@ liv  2022       7    1003
      2026      12    2732
 ```
 
-## Result: PASSED (0 failures, 4 warnings)
+## Result: PASSED (0 failures, 5 warnings)
 
-Generated 2026-12-08T21:23:58Z (GitHub run 5)
-<!-- run-status: {"generated_utc": "2026-12-08T21:23:58Z", "passed": true, "run_number": "5", "run_id": "48164632602", "rows": 106296} -->
+Generated 2026-12-15T06:40:35Z (GitHub run 16)
+<!-- run-status: {"generated_utc": "2026-12-15T06:40:35Z", "passed": true, "run_number": "16", "run_id": "49481174881", "rows": 106744} -->
