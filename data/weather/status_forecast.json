@@ -1,12 +1,10 @@
 {
   "mode": "forecast",
-  "generated_utc": "2026-12-10T09:59:03Z",
+  "generated_utc": "2026-12-15T07:05:23Z",
   "passed": true,
-  "rows": 230,
-  "courses": 2,
+  "rows": 0,
+  "courses": 0,
   "problems": [],
-  "events": [
-    "PGA Tour Q-School presented by Korn Ferry"
-  ],
+  "events": [],
   "unknown_venues": []
 }
