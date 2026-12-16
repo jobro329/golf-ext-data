@@ -21,13 +21,12 @@ File: `output/rounds_ext.csv`, 106,744 rows
 - WARN **new player ids**: 34 ids not yet in the crosswalk (new names; the model adds them). e.g. ['Jack Dyer', 'Louis Dobbelar', 'Steve Lewton', 'Damien McGrane', 'JR Galbraith', 'Greg Dalziel', 'Coby Carruthers', 'Matt Jager']
 - WARN **ids with two spellings**: 1 ids appear under different spellings
 - PASS **leaderboards consistent**: lowest total holds 1st in 100.0% of events; median Spearman(position, total) 0.997
-- PASS **baseline rows still present**: 100.00% of 106,296 previously validated rows found
+- PASS **baseline rows still present**: 100.00% of 106,744 previously validated rows found
 - PASS **baseline scores unchanged**: 100.00% identical
-- PASS **row count not shrinking**: 106,744 rows now vs 106,296 before
+- PASS **row count not shrinking**: 106,744 rows now vs 106,744 before
 
 ## New since last copy
-448 rows beyond the baseline, 1 new events:
-- 2026-12-10 eur AfrAsia Bank Mauritius Open (401921634)
+0 rows beyond the baseline, 0 new events:
 
 ## Coverage
 ```
@@ -51,5 +50,5 @@ liv  2022       7    1003
 
 ## Result: PASSED (0 failures, 5 warnings)
 
-Generated 2026-12-15T06:40:35Z (GitHub run 16)
-<!-- run-status: {"generated_utc": "2026-12-15T06:40:35Z", "passed": true, "run_number": "16", "run_id": "49481174881", "rows": 106744} -->
+Generated 2026-12-16T04:21:00Z (GitHub run 6)
+<!-- run-status: {"generated_utc": "2026-12-16T04:21:00Z", "passed": true, "run_number": "6", "run_id": "49717433178", "rows": 106744} -->
