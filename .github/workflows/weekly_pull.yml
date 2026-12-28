@@ -1,11 +1,16 @@
-name: DP World + LIV weekly pull
+name: DP World + Korn Ferry weekly pull
 
 on:
   schedule:
     # Tuesdays 09:17 UTC (5:17 AM Atlantic in winter, 6:17 AM in summer). GitHub can start scheduled runs late,
     # so this leaves hours of room before the Claude model's Tuesday run at 2:34 PM Atlantic.
     - cron: "17 9 * * 1"   # Mondays 09:17 UTC (5:17 AM Atlantic), before the Monday model run
-  workflow_dispatch: {}        # "Run workflow" button for manual runs
+  workflow_dispatch:            # "Run workflow" button for manual runs
+    inputs:
+      backfill:
+        description: "One-time history, e.g. ntw:2023 (leave blank for a normal weekly run)"
+        required: false
+        default: ""
 
 permissions:
   contents: write              # lets the job commit the validated data back to this repo
@@ -29,8 +34,8 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Pull DP World Tour and LIV rounds from ESPN
-        run: python scripts/pull_espn_tours.py --skip-file reference/pga_feed_event_ids.csv --out output
+      - name: Pull DP World Tour and Korn Ferry rounds from ESPN
+        run: python scripts/pull_espn_tours.py --skip-file reference/pga_feed_event_ids.csv --out output ${{ inputs.backfill && format('--backfill {0}', inputs.backfill) || '' }}
 
       - name: Validate (player ids, duplicates, real scores, nothing lost vs last week)
         run: >
@@ -48,7 +53,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: dpwt-liv-${{ github.run_number }}
+          name: dpwt-kft-${{ github.run_number }}
           path: output/
           retention-days: 30
           if-no-files-found: warn
@@ -65,10 +70,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           git diff --cached --quiet && { echo "No changes"; exit 0; }
-          git commit -m "DP World/LIV weekly pull $(date -u +%F)"
+          git commit -m "DP World/Korn Ferry weekly pull $(date -u +%F)"
           for i in 1 2 3; do
             git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
             sleep 5
           done
           exit 1
-
