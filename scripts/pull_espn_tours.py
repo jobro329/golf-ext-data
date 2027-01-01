@@ -2,7 +2,8 @@
 
 Dec 2026: LIV removed (league wound down; its 2022-26 rounds stay in the baseline). Korn Ferry Tour (ESPN league
 "ntw") added. Korn Ferry problems are warnings, never failures, so they can't block the DP World pull.
-One-time history: --backfill ntw:2023 pulls every completed Korn Ferry event from 2023 on.
+One-time history: --backfill ntw:2023 pulls every completed Korn Ferry event from 2023 on; --backfill eur:2018 fills
+the missing DP World seasons (2019, most of 2020 and 2018). Problems with backfill events are warnings, not failures.
 
 GitHub Actions incremental weekly version. Preserves the existing validated history and adds recent completed events.
 Arguments for the independent GitHub runner:
@@ -225,6 +226,8 @@ def main(inspect=False, skip_file=None, out_dir=None, baseline_file="data/rounds
                 if (event_day < cutoff and league != bf_league) or event_day >= today:
                     continue
                 eligible += 1
+                # Backfill (history) events: a problem is a warning, so one odd old event can't fail the weekly run
+                ev_issues = warnings if (league in SOFT or (league == bf_league and event_day < cutoff)) else errors
                 try:
                     response = historical_leaderboard(league, eid)
                     if inspect:
@@ -243,7 +246,7 @@ def main(inspect=False, skip_file=None, out_dir=None, baseline_file="data/rounds
                     out += [dict(r, year=year) for r in rows]
                     print(f"added {league} {year} {eid} {m['label']}: {len(rows)} rounds", flush=True)
                 except Exception as exc:
-                    issues.append(f"{league} {year} {eid} {m['label']}: {exc}")
+                    ev_issues.append(f"{league} {year} {eid} {m['label']}: {exc}")
                 time.sleep(0.7)
             print(f"{league} {year}: {len(cal)} calendar entries, {eligible} missing recent completed events", flush=True)
 
@@ -252,7 +255,7 @@ def main(inspect=False, skip_file=None, out_dir=None, baseline_file="data/rounds
         print("FAILED: ESPN fetch problems (baseline not overwritten):\n" + "\n".join(errors), flush=True)
         sys.exit(1)
     if warnings:
-        print(f"WARNINGS ({len(warnings)}, Korn Ferry only; DP World unaffected):\n  " + "\n  ".join(warnings[:30]), flush=True)
+        print(f"WARNINGS ({len(warnings)}, Korn Ferry or backfill history only; this week's DP World unaffected):\n  " + "\n  ".join(warnings[:30]), flush=True)
         with open(f"{PQ}/pull_warnings.txt", "w") as f:
             f.write("\n".join(warnings))
 
