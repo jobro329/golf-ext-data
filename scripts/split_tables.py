@@ -1,36 +1,47 @@
 """Split rounds_ext.csv into the four compact tables stored in the Claude project (data/ext_*.csv).
 
-The single CSV (~9 MB) is too big for the project's space limit; these four tables (~3 MB) rebuild to exactly the
-same rows, and the model's history_build.py reads them directly. The same cleaning history_build.py applies is done
-first (drop partial rounds, whose par differs from the event-round par, and Dunhill Links rounds 1-3), so these tables
-match the format of the copy already in the project. Run after validate.py passes:
+The single CSV (~14 MB) is too big for the project's space limit; these four tables rebuild to exactly the same
+rows, and the model's history_build.py reads them directly. Run after validate.py passes:
   python scripts/split_tables.py output/rounds_ext.csv output/project_tables
+
+Cleaning (same as history_build.clean_ext, Dec 2026):
+  - a (tournament, round, par) group with fewer than 20 golfers = partial / odd-par rounds -> dropped
+  - two-course rounds (two big par groups, e.g. Australian Open R1-R2) are KEPT. Before Dec 2026 the off-mode
+    course was dropped, which lost half the field. ext_scores.csv carries par_adj = this row's par minus the
+    event-round par in ext_event_rounds.csv (0 for almost every row).
+  - Alfred Dunhill Links R1-R3 are KEPT (the model pools them into one rotation field).
 """
 import os
 import sys
 
 import pandas as pd
 
+MIN_GROUP = 20
+
 
 def main(src, out):
     os.makedirs(out, exist_ok=True)
     X = pd.read_csv(src, dtype={"player_id": str, "tournament_id": str})
     n0 = len(X)
-    mode = X.groupby(["tournament_id", "round"]).par.transform(lambda v: v.mode().iloc[0])
-    multi = X.tournament_name.str.contains("Dunhill Links", case=False) & (X["round"] < 4)
-    X = X[(X.par == mode) & ~multi].copy()
-    print(f"cleaning: kept {len(X):,} of {n0:,} rows")
-    ev = X.groupby(["tournament_id", "round"]).agg(year=("year", "first"), tour=("tour", "first"),
-                                                   tournament_name=("tournament_name", "first"),
-                                                   start_date=("start_date", "first"), par=("par", "first")).reset_index()
+    k = ["tournament_id", "round"]
+    size = X.groupby(k + ["par"]).player_id.transform("size")
+    X = X[size >= MIN_GROUP].copy()
+    mode = X.groupby(k).par.transform(lambda v: v.mode().iloc[0])
+    X["par_adj"] = (X.par - mode).astype(int)
+    print(f"cleaning: kept {len(X):,} of {n0:,} rows; second-course rows (par_adj != 0): {int((X.par_adj != 0).sum()):,}")
+    ev = X.assign(par=mode).groupby(k).agg(year=("year", "first"), tour=("tour", "first"),
+                                           tournament_name=("tournament_name", "first"),
+                                           start_date=("start_date", "first"), par=("par", "first")).reset_index()
     pl = X.drop_duplicates("player_id")[["player_id", "player_name"]]
     pe = X.drop_duplicates(["tournament_id", "player_id"])[["tournament_id", "player_id", "position"]]
-    sc = X[["tournament_id", "round", "player_id", "score"]]
+    sc = X[["tournament_id", "round", "player_id", "score", "par_adj"]]
     # round-trip check: the four tables must rebuild the cleaned rows exactly (names: one spelling per id)
-    back = sc.merge(ev, on=["tournament_id", "round"]).merge(pl, on="player_id").merge(pe, on=["tournament_id", "player_id"])
-    k = ["tournament_id", "round", "player_id"]
-    a = X.drop(columns=["player_name"]).sort_values(k).reset_index(drop=True)
-    b = back[X.columns].drop(columns=["player_name"]).sort_values(k).reset_index(drop=True)
+    back = sc.merge(ev, on=k).merge(pl, on="player_id").merge(pe, on=["tournament_id", "player_id"])
+    back["par"] = back.par + back.par_adj
+    cols = [c for c in X.columns if c != "par_adj"]
+    kk = ["tournament_id", "round", "player_id"]
+    a = X[cols].drop(columns=["player_name"]).sort_values(kk).reset_index(drop=True)
+    b = back[cols].drop(columns=["player_name"]).sort_values(kk).reset_index(drop=True)
     if len(a) != len(b) or not a.astype(str).equals(b.astype(str)):
         sys.exit("round-trip check failed: tables do not rebuild rounds_ext.csv")
     ev.to_csv(f"{out}/ext_event_rounds.csv", index=False)
