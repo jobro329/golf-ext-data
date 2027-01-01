@@ -67,7 +67,6 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401270132,2,2021,eur,Betfred British Masters hosted by Danny Willett,2021-05-12,72.0
 401270132,3,2021,eur,Betfred British Masters hosted by Danny Willett,2021-05-12,72.0
 401270132,4,2021,eur,Betfred British Masters hosted by Danny Willett,2021-05-12,72.0
-401270132,5,2021,eur,Betfred British Masters hosted by Danny Willett,2021-05-12,72.0
 401270153,1,2021,eur,Made in HimmerLand presented by FREJA,2021-05-27,71.0
 401270153,2,2021,eur,Made in HimmerLand presented by FREJA,2021-05-27,71.0
 401270153,3,2021,eur,Made in HimmerLand presented by FREJA,2021-05-27,71.0
@@ -127,6 +126,9 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401270167,2,2021,eur,Dutch Open,2021-09-16,72.0
 401270167,3,2021,eur,Dutch Open,2021-09-16,72.0
 401270167,4,2021,eur,Dutch Open,2021-09-16,72.0
+401270168,1,2021,eur,Alfred Dunhill Links Championship,2021-09-30,72.0
+401270168,2,2021,eur,Alfred Dunhill Links Championship,2021-09-30,72.0
+401270168,3,2021,eur,Alfred Dunhill Links Championship,2021-09-30,72.0
 401270168,4,2021,eur,Alfred Dunhill Links Championship,2021-09-30,72.0
 401270169,1,2021,eur,ACCIONA Open de Espana,2021-10-07,71.0
 401270169,2,2021,eur,ACCIONA Open de Espana,2021-10-07,71.0
@@ -260,6 +262,9 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401387836,2,2022,eur,Cazoo Open de France,2022-09-22,71.0
 401387836,3,2022,eur,Cazoo Open de France,2022-09-22,71.0
 401387836,4,2022,eur,Cazoo Open de France,2022-09-22,71.0
+401387837,1,2022,eur,Alfred Dunhill Links Championship,2022-09-29,72.0
+401387837,2,2022,eur,Alfred Dunhill Links Championship,2022-09-29,72.0
+401387837,3,2022,eur,Alfred Dunhill Links Championship,2022-09-29,72.0
 401387837,4,2022,eur,Alfred Dunhill Links Championship,2022-09-29,72.0
 401387838,1,2022,eur,acciona Open de España pres. by Madrid,2022-10-06,71.0
 401387838,2,2022,eur,acciona Open de España pres. by Madrid,2022-10-06,71.0
@@ -293,7 +298,6 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401426488,2,2022,eur,Catalunya Championship,2022-04-28,72.0
 401426488,3,2022,eur,Catalunya Championship,2022-04-28,72.0
 401426488,4,2022,eur,Catalunya Championship,2022-04-28,72.0
-401426488,5,2022,eur,Catalunya Championship,2022-04-28,72.0
 401456152,1,2022,eur,JP McManus Pro-Am,2022-07-04,72.0
 401456152,2,2022,eur,JP McManus Pro-Am,2022-07-04,72.0
 401461275,1,2022,eur,Portugal Masters,2022-10-27,71.0
@@ -329,8 +333,6 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401494359,2,2022,eur,Investec SA Open Championship,2022-12-01,72.0
 401494359,3,2022,eur,Investec SA Open Championship,2022-12-01,72.0
 401494359,4,2022,eur,Investec SA Open Championship,2022-12-01,72.0
-401494360,1,2022,eur,ISPS Handa Australian Open,2022-12-01,72.0
-401494360,2,2022,eur,ISPS Handa Australian Open,2022-12-01,70.0
 401494360,3,2022,eur,ISPS Handa Australian Open,2022-12-01,70.0
 401494360,4,2022,eur,ISPS Handa Australian Open,2022-12-01,70.0
 401494361,1,2022,eur,Alfred Dunhill Championship,2022-12-08,72.0
@@ -540,6 +542,9 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401503476,2,2023,eur,Cazoo Open de France,2023-09-21,71.0
 401503476,3,2023,eur,Cazoo Open de France,2023-09-21,71.0
 401503476,4,2023,eur,Cazoo Open de France,2023-09-21,71.0
+401503477,1,2023,eur,Alfred Dunhill Links Championship,2023-10-05,72.0
+401503477,2,2023,eur,Alfred Dunhill Links Championship,2023-10-05,72.0
+401503477,3,2023,eur,Alfred Dunhill Links Championship,2023-10-05,72.0
 401503478,1,2023,eur,acciona Open de España pres. by Madrid,2023-10-12,71.0
 401503478,2,2023,eur,acciona Open de España pres. by Madrid,2023-10-12,71.0
 401503478,3,2023,eur,acciona Open de España pres. by Madrid,2023-10-12,71.0
@@ -718,6 +723,9 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401602838,2,2024,eur,acciona Open de España pres. by Madrid,2024-09-26,71.0
 401602838,3,2024,eur,acciona Open de España pres. by Madrid,2024-09-26,71.0
 401602838,4,2024,eur,acciona Open de España pres. by Madrid,2024-09-26,71.0
+401602839,1,2024,eur,Alfred Dunhill Links Championship,2024-10-03,72.0
+401602839,2,2024,eur,Alfred Dunhill Links Championship,2024-10-03,72.0
+401602839,3,2024,eur,Alfred Dunhill Links Championship,2024-10-03,72.0
 401602839,4,2024,eur,Alfred Dunhill Links Championship,2024-10-03,72.0
 401602840,1,2024,eur,FedEx Open de France,2024-10-10,71.0
 401602840,2,2024,eur,FedEx Open de France,2024-10-10,71.0
@@ -1107,6 +1115,9 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401734068,2,2025,eur,FedEx Open de France,2025-09-18,71.0
 401734068,3,2025,eur,FedEx Open de France,2025-09-18,71.0
 401734068,4,2025,eur,FedEx Open de France,2025-09-18,71.0
+401734069,1,2025,eur,Alfred Dunhill Links Championship,2025-10-02,72.0
+401734069,2,2025,eur,Alfred Dunhill Links Championship,2025-10-02,72.0
+401734069,3,2025,eur,Alfred Dunhill Links Championship,2025-10-02,72.0
 401734070,1,2025,eur,Genesis Championship,2025-10-23,71.0
 401734070,2,2025,eur,Genesis Championship,2025-10-23,71.0
 401734070,3,2025,eur,Genesis Championship,2025-10-23,71.0
@@ -1313,6 +1324,9 @@ tournament_id,round,year,tour,tournament_name,start_date,par
 401822703,2,2026,eur,FedEx Open de France,2026-09-24,71.0
 401822703,3,2026,eur,FedEx Open de France,2026-09-24,71.0
 401822703,4,2026,eur,FedEx Open de France,2026-09-24,71.0
+401822704,1,2026,eur,Alfred Dunhill Links Championship,2026-10-01,72.0
+401822704,2,2026,eur,Alfred Dunhill Links Championship,2026-10-01,72.0
+401822704,3,2026,eur,Alfred Dunhill Links Championship,2026-10-01,72.0
 401822704,4,2026,eur,Alfred Dunhill Links Championship,2026-10-01,72.0
 401822705,1,2026,eur,Open de España pres. by Madrid,2026-10-08,71.0
 401822705,2,2026,eur,Open de España pres. by Madrid,2026-10-08,71.0

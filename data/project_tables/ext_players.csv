@@ -1016,11 +1016,16 @@ player_id,player_name
 3970,Troy Merritt
 4894441,Ben Jones
 7008,Brett Rankin
+4791222,Mac Meissner
+11345,Travis Smyth
+4567003,Denzel Ieremia
+9354,Javier Ballesteros
+4894440,Jack Dyer
+4894439,Russell Chrystie
 4895429,David Puig
 4895426,Joel Moscatel
 4895427,Carlos Sanchez Molina
 4895428,Alfonso Buendia
-9354,Javier Ballesteros
 8887,Zhengkai Bai
 4899345,Zheng-kai Bai
 10689,Toni Ferrer
@@ -1163,7 +1168,6 @@ player_id,player_name
 4872728,Sam Bairstow
 5084021,Calum Scott
 5084024,John Gough
-4894439,Russell Chrystie
 5084023,Habebul Islam
 5080434,Barclay Brown
 1519,Stephen Dodd
@@ -1232,6 +1236,16 @@ player_id,player_name
 1674,Peter Uihlein
 4368975,David Micheluzzi
 4708170,Christiaan Burke
+4368972,Daniel Gale
+328,Geoff Ogilvy
+4612957,Louis Dobbelar
+5000,Aaron Pike
+4612947,Jediah Morgan
+5075306,Trent Phillips
+4412529,Nathan Barbieri
+1359,Sean O'Hair
+4612945,Josh Armstrong
+5309,Steve Lewton
 10588,Jeremy Paul
 5104245,Luis Masaveu
 5104243,Quim Vidal
@@ -1257,13 +1271,11 @@ player_id,player_name
 3351,Marc Leishman
 10812,Thomas Power Horan
 4612969,Chang Gi Lee
-328,Geoff Ogilvy
 4348380,Nick Voke
 11342,Harrison Endycott
 1216,Nick Flanagan
 5220,Gunner Wiebe
 11341,Samuel Eaves
-4567003,Denzel Ieremia
 10318,Yan-wei Liu
 4368981,Cameron John
 10828,Cory Crawford
@@ -1274,9 +1286,7 @@ player_id,player_name
 5118372,Connor McKinney
 1384,Michael Sim
 4407524,Douglas Klein
-4412529,Nathan Barbieri
 3836,Scott Strange
-5000,Aaron Pike
 4217,Jamie Arnold
 4412532,Jack Thompson
 10342,Aaron Wilkin
@@ -1286,7 +1296,6 @@ player_id,player_name
 4715022,Christopher Wood
 3664,Peter Wilson
 11235,Anthony Quayle
-11345,Travis Smyth
 4608565,Blake Collyer
 5930,Stephen Allan
 4585,Scott Arnold
@@ -1297,16 +1306,13 @@ player_id,player_name
 3818,Rohan Blizard
 4612950,Charlie Dann
 10905,Brett Coletta
-4612947,Jediah Morgan
 7013,Andrew Evans
-4612945,Josh Armstrong
 10215,Lincoln Tighe
 4982171,Lawry Flynn
 5118388,Kit Bittle
 5118382,Lawrence Curtis
 10332,Harry Bateman
 5118387,Darcy Brereton
-4368972,Daniel Gale
 5118390,Callan Barrow
 5118379,Brenton Fowler
 5118389,Braden Becker
@@ -1542,8 +1548,12 @@ player_id,player_name
 5149774,Sebastian Wiis
 5074948,August Thor Host
 7541,Manuel Elvira
+10096,Ryan Ruffels
 5158274,Max Kennedy
+3831,Damien McGrane
 5158273,Zak Morgan
+5102587,Michael Stewart
+10532,JR Galbraith
 5076011,Adrien Dumont de Chassart
 5160067,Joshua Berry
 5160068,René Bergendi
@@ -1562,6 +1572,8 @@ player_id,player_name
 5172130,Oscar Couilleau
 8921,Jerome Lando-Casanova
 5172128,Clement Guichard
+5174495,Rory Franssen
+4699318,Sarit Suwannarut
 4897393,Victor Garcia Broto
 5175603,Juan Salama Monsalve
 5175604,Ignacio Gomez Osuna
@@ -1607,7 +1619,12 @@ player_id,player_name
 5186656,Sentanio Minnie
 5186647,Matt Mclean
 5186652,James Conran
+6825,Patrick Rodgers
+4412531,Jasper Stubbs
 16,Aaron Baddeley
+4570136,Nicolo Galletti
+3312,Michael Block
+5186645,Matias Sanchez
 5188673,Altin Van Der Merwe
 5075662,Hunter Epson
 5188674,Ethan Smith
@@ -1616,26 +1633,21 @@ player_id,player_name
 4610060,Samuel Simpson
 5188046,Taishi Moto
 5188045,Phoenix Campbell
+5188043,Connor McDade
 5188671,David Rowland Montague Amm
+5188042,Zack Swanwick
 5188041,Corey Lamb
 5188677,Jordan Burnand
 11385,Rico Hoey
 5188678,William Louis Boshoff
+5119687,Jack Buchanan
 5188680,Daniel Bennett
+5119689,Jake Hughes
 5188676,Keagan Crosbie
 5188672,Ivan Verster
 5188679,Matthis Besard
 5188040,William Bayliss
 5188675,Slenda Sithebe
-6825,Patrick Rodgers
-4412531,Jasper Stubbs
-4570136,Nicolo Galletti
-3312,Michael Block
-5186645,Matias Sanchez
-5188043,Connor McDade
-5188042,Zack Swanwick
-5119687,Jack Buchanan
-5119689,Jake Hughes
 5188044,Michael Pearce
 5189830,Conner Mackenzie
 4610050,Quintin Wilsnach
@@ -1732,7 +1744,6 @@ player_id,player_name
 5211010,Tse-Yu Chang
 5211006,Zijie Huang
 4823982,Shun Yat Hak
-4699318,Sarit Suwannarut
 5211011,Senshou Cao
 5210993,Xiaolang Zhang
 10490,Yilong Chen
@@ -1827,6 +1838,11 @@ player_id,player_name
 5692,Peter Malnati
 5152205,Josele Ballester
 5502,Andrew Putnam
+5110034,Caleb Surratt
+5239161,Greg Dalziel
+4906308,Denwit Boriboonsub
+5221288,Barend Botha
+5223866,Sampson Zheng
 5237301,Benjamin Kedochim
 10594,Franck Daux
 4605778,Hongtaek Kim
@@ -1870,12 +1886,19 @@ player_id,player_name
 5255070,Wil Daibarra
 5255067,Bradley Kivimets
 5255072,Max Charles
-5257247,Jye Pickin
-5257249,Tyler Hodge
-2732,Michael Miller
-5257251,Hyunjun Sang
 4348465,MK Kim
 5147097,Karl Vilips
+5257246,Josiah Gilbert
+5257247,Jye Pickin
+5147093,Bastien Amat
+4699326,Jean Bekirian
+5257249,Tyler Hodge
+5257248,Coby Carruthers
+5217,Matt Jager
+5257250,Billy Dowling
+2732,Michael Miller
+5257251,Hyunjun Sang
+5257245,Samuel Cascio
 9126,Corey Conners
 6931,Mackenzie Hughes
 4610053,Kieron Van Wyk
@@ -1889,14 +1912,11 @@ player_id,player_name
 10238,Davis Bryant
 5129901,Kieran Vincent
 5080629,Albert Boneta
-5147093,Bastien Amat
-4699326,Jean Bekirian
 5259908,Tyran Snyders
 6632,Graham Van der merwe
 4867369,Otto Van Buynder
 4708886,Werner Deyzel
 5258731,Gabriel Le Court De Billot
-5110034,Caleb Surratt
 1745,Anthony Kim
 4565481,Preston Summerhays
 4419142,Akshay Bhatia
@@ -1963,7 +1983,6 @@ player_id,player_name
 5223193,Bo Peng
 5278650,Ming Pang
 5279684,Junseo Lee
-5223866,Sampson Zheng
 5279419,Oliver Roberts
 10856,Leon Acikalin
 5281172,Ulas Karatas
@@ -2005,7 +2024,6 @@ player_id,player_name
 5296719,Viktor Nordwall
 5199862,Ben Sigel
 5296805,Toby Hunt
-5174495,Rory Franssen
 5126234,Gabriel Morgan-Birke
 5209801,Herman Wibe Sekne
 5299004,Michael Mjaaseth
@@ -2025,6 +2043,9 @@ player_id,player_name
 5310068,Aaron Van Hauwe
 5310071,Noa Auch Roy
 5310070,Alexis Leray
+5146659,Luis Carrera
+5311359,John Paterson
+9932,MJ Maguire
 5312650,Alvaro Morales
 5312651,Ignacio Mateo Fraga
 5312648,Sebastian Desoisa
@@ -2077,7 +2098,6 @@ player_id,player_name
 5327295,Blake Phillips
 5327980,Pierre Viallaneix
 5327983,Daniel Cronje
-5146659,Luis Carrera
 5319098,Warwick Purchase
 5327981,Marcus Sandile Taylor
 5327982,Joshua Koekemoer
@@ -2185,10 +2205,11 @@ player_id,player_name
 4894466,Cohen Trolio
 5296717,Rudy Sautron
 5453313,Tao Pemerika
-5102587,Michael Stewart
 5119559,Charles Porter
 5334768,Declan O'Donovan
 5454890,Pavit Tangkamolprasert
+5289812,Michael La Sasso
+9379,Austen Truslow
 5456008,Alejandro Rodriguez Andreu
 5456009,Sergio Jiménez Romero
 5456010,Gonzalo Baños Ramos
@@ -2208,14 +2229,11 @@ player_id,player_name
 5077277,Teayang Jung
 5350271,Seungtaek Oh
 4699384,Minjun Kim
-5289812,Michael La Sasso
 5147210,Ross Steelman
 5185068,Maxwell Ford
 5191430,Thomas Giroux
-5217,Matt Jager
 5217199,Tommy Morrison
 5240166,Maxence Giboudot
-5257248,Coby Carruthers
 5369401,Jansen Preston
 5480248,Zachary Ion
 5480249,Robbie Minns
@@ -2227,8 +2245,6 @@ player_id,player_name
 5480261,Lachie Aylen
 5480262,Jason Hong
 5480263,Austin Gean
-9379,Austen Truslow
-9932,MJ Maguire
 10980,Sahith Theegala
 4349547,Kevin Yu
 5332047,Taisei Nagasaki
@@ -2259,7 +2275,6 @@ player_id,player_name
 1195,Scott Gutschewski
 1254,Robert Garrigus
 1264,Camilo Villegas
-1359,Sean O'Hair
 1568,Josh Teater
 1613,Sam Saunders
 1798,Tommy Gainey
@@ -2301,7 +2316,6 @@ player_id,player_name
 4708134,Quade Cummins
 4780,Bo Hoag
 4781810,Peter Knade
-4791222,Mac Meissner
 4824027,Scott Stevens
 4837368,Pierceson Coody
 4868733,Joe Highsmith
@@ -2385,27 +2399,31 @@ player_id,player_name
 5259,Julián Etulain
 7082,Whee Kim
 9525,Brian Campbell
+11416,Daniel Faccini
+1257,Spencer Levin
 1778,Kyle Stanley
 1935,Ryan Blaum
+4408319,Danny Walker
+4423890,Brendon Michael Doyle
 4589406,Isaiah Salinda
 4610386,Taylor Dickson
 4904293,Alex Weiss
 5075659,RJ Manke
 5126230,Juan Moncayo
 5126231,Blake Wagoner
+5126232,Daniel Robinson
+5126233,Daniel Zuluaga
 10053,Jack Maguire
 10197,Dalton Ward
 10562,Hayden Springer
 11380,Tee-K Kelly
 11483,Logan McCracken
 1173,Jason Bohn
-1257,Spencer Levin
 1276,Derek Lamely
 1734,Kyle Reifers
 4408324,Ian Holt
 4904295,Jay Card III
 5044431,Bryce Hendrix
-5075306,Trent Phillips
 5137662,Anthony Purcea
 5137663,Ben Smith
 6017,C.T. Pan
@@ -2419,7 +2437,6 @@ player_id,player_name
 4364744,Chris Crisologo
 4408312,Joseph Winslow
 4408318,Jeffrey Kang
-4408319,Danny Walker
 4683964,Chase Johnson
 4870462,Tripp Kinney
 4901369,Brett White
@@ -2501,12 +2518,17 @@ player_id,player_name
 5146168,Drew Salyers
 5146169,Troy Taylor II
 5146170,Rick Palonis
+10668,Wyatt Worthington II
 4412,Michael Arnaud
+4868352,Matthew Picanso
+5061490,"Everett Whiten, Jr."
 5076025,William Mouw
 5104297,Patrick Welch
 5146641,Ryan Burnett
 6108,Mark Murphy
 6171,Billy Kennerly
+9271,Jimmy Gunn
+9564,Sebastian Cappelen
 1049,Brian Davis
 4368960,Grant Booth
 4567001,T.K. Kim
@@ -2544,7 +2566,6 @@ player_id,player_name
 709,John Rollins
 4690756,Luke Gannon
 4873892,James Carr Vernon
-5061490,"Everett Whiten, Jr."
 5074950,Austin Hitt
 5152322,Evan Katz
 5152323,Nate Angus
@@ -2609,7 +2630,6 @@ player_id,player_name
 5619,Robert Streb
 6015,Adam Long
 7115,Omar Tejeira
-11416,Daniel Faccini
 4881857,Brian Carlson
 4997636,Marcus Byrd
 5139661,Mateo Fernández de Oliveira
@@ -2689,7 +2709,6 @@ player_id,player_name
 5214987,Cole Sherwood
 5214988,Kyle Cottam
 774,Bill Haas
-9271,Jimmy Gunn
 1157,Tim Wilkinson
 4426181,Sam Stevens
 5078203,Charles Jahn
@@ -2745,7 +2764,6 @@ player_id,player_name
 5169608,Chase Sienkiewicz
 5209442,Neal Shipley
 5217048,Johnny Keefer
-5221288,Barend Botha
 5258812,Zach James
 5258816,Nate Stember
 5258822,Owen Stamper
@@ -2753,7 +2771,6 @@ player_id,player_name
 6954,Matt NeSmith
 808,George McNeill
 9531,Robby Shelton
-9564,Sebastian Cappelen
 4904292,Brandon Hoelzer
 5222665,Chris Francoeur
 11074,Brandon Matthews
@@ -2765,6 +2782,9 @@ player_id,player_name
 10411,Esteban Jaramillo
 5230729,Hunter Wolcott
 5258814,Gavin Cohen
+5265309,Eduardo Carrete
+5265310,Nicolas Quintero
+5265311,Oscar Hernandez
 10445,Derek Bard
 10577,Aaron Wise
 3089160,Leandro Marelli
@@ -2816,13 +2836,14 @@ player_id,player_name
 4921329,Michael Brennan
 5289156,Jake Sollon
 5289157,Jack Marcotte
-5147096,Brendan Valdes
-5289821,Phichaksn Maichon
 4570138,Ian Gilligan
 5143188,Omar Morales
+5147096,Brendan Valdes
 5203535,Jackson Van Paris
-5258815,Lance Yates
+5218151,Alex Goff
 5289820,Sebastian Moss
+5289821,Phichaksn Maichon
+5258815,Lance Yates
 5291012,Nic Cassidy
 5291013,Kellen Dean
 5291014,Egor Zubov
@@ -2833,7 +2854,6 @@ player_id,player_name
 5291813,Ethan Davidson
 9040,Zac Blair
 4870467,Chris Korte
-5126232,Daniel Robinson
 5218595,Evan Brown
 5252209,Connor Jones
 5293151,Sangha Park
